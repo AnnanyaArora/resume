@@ -1,0 +1,162 @@
+.skills-section {
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+
+.skills-grid div {
+  padding: 4px 0;
+  word-wrap: break-word;
+}
+
+@media (min-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media print {
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+*{
+    margin:0;
+   padding: 0;
+   box-sizing: border-box;
+}
+body{
+    color: #333;
+   font-family:'open Sans',sans-serif;
+}
+i{
+    font-style: normal;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 0;
+    border-bottom: 1px solid black;
+  }
+  
+  .header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  
+  .header-left h1 {
+    font-size: 1.3rem;
+    margin: 0;
+      line-height: 1.2; 
+  }
+  
+  .contact-links {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .contact-links a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1rem;
+    font-size: 0.9rem;
+  padding: 3px;
+
+  }
+  
+  .contact-links a:hover {
+    color: rgb(108, 108, 220);
+  }
+  
+  .profile-pic {
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .leetcode-icon {
+    width: 17px;
+    height: 17px;
+   
+  }
+  
+  
+a{ 
+  
+
+    color: #333;
+    text-decoration: none;
+    padding: 5px;
+}
+a:hover{
+    color:rgb(108, 108, 220);
+    text-decoration: none;
+}
+.container{
+    width: 794px;
+    height:1123px;
+    border:2px solid black;
+    
+    
+    padding:30px 40px ;
+    margin:auto;
+}
+
+
+#mark{
+   /*border: 2px solid black;*/
+   margin:10px;
+   
+   
+}
+
+h2{
+    border-bottom:2px solid black;
+   /* margin-top:5px;
+    margin-bottom:5px;*/
+}
+#bold-text{
+    font-weight: bolder;
+}
+
+
+.education-entry {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  
+  .edu-left, .edu-right {
+    width: 48%;
+  }
+  .edu-right{
+    width: 200px;
+  }
+  .project-entry {
+  margin-bottom: 2px; /* Space between projects */
+  padding-bottom: 4px;
+  border-bottom: 1px solid #ccc; /* Optional light line between projects */
+}
+
+.project-entry:last-child {
+  border-bottom: none; /* Remove border after last project */
+}
+.korus-section{
+  margin-top: -10px;
+}
+
+
+  
